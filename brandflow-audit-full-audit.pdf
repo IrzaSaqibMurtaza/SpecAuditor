@@ -1,0 +1,807 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 8225
+>>
+stream
+0.200025 w
+0 G
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.114 0.306 0.847 rg
+44. 795.8899999999999864 Td
+(SpecAuditor  ·  Full Requirement Audit Report) Tj
+ET
+BT
+/F2 18 Tf
+20.6999999999999993 TL
+0.059 0.09 0.165 rg
+44. 777.8899999999999864 Td
+(BrandFlow Audit) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.392 0.455 0.545 rg
+44. 755.8899999999999864 Td
+(Generated Dec 25, 2026, 1:58 PM  ·  Quality: Needs Refinement) Tj
+ET
+0.8 0.84 0.88 RG
+0.75 w
+44. 736.8899999999999864 m
+551.2799999999999727 736.8899999999999864 l
+S
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0.059 0.09 0.165 rg
+44. 718.8899999999999864 Td
+(Submitted Requirements) Tj
+ET
+0.89 0.91 0.94 RG
+0.6 w
+44. 712.8899999999999864 m
+551.2799999999999727 712.8899999999999864 l
+S
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.118 0.161 0.231 rg
+44. 698.8899999999999864 Td
+(BrandFlow lets users upload brand guidelines and organize content using a calendar.) Tj
+ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0.059 0.09 0.165 rg
+44. 675.7799999999999727 Td
+(1. Requirement Analysis) Tj
+ET
+0.89 0.91 0.94 RG
+0.6 w
+44. 669.7799999999999727 m
+551.2799999999999727 669.7799999999999727 l
+S
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+44. 655.7799999999999727 Td
+(Quality Assessment: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.059 0.09 0.165 rg
+135.0799999999999841 655.7799999999999727 Td
+(Needs Refinement) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+44. 640.3600000000000136 Td
+(Confirmed Requirements Count: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.118 0.161 0.231 rg
+185.1200000000000045 640.3600000000000136 Td
+(2) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+44. 624.9400000000000546 Td
+(Total Findings Identified: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.118 0.161 0.231 rg
+152.5400000000000205 624.9400000000000546 Td
+(1) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+44. 605.5199999999999818 Td
+(Core flows are clear; limits need confirmation.) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+44. 584.4100000000000819 Td
+(Confirmed Requirements Extracted) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 568.2999999999999545 Td
+(R1: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.118 0.161 0.231 rg
+68.9200000000000017 568.2999999999999545 Td
+(Upload brand guidelines \("upload brand guidelines"\)) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 552.8799999999999955 Td
+(R2: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.118 0.161 0.231 rg
+68.9200000000000017 552.8799999999999955 Td
+(Organize content using a calendar \("organize content using a calendar"\)) Tj
+ET
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+44. 531.4600000000000364 Td
+(What Is Already Clear) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.2 0.255 0.333 rg
+52. 515.3499999999999091 Td
+(• Clear core goal) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+44. 494.92999999999995 Td
+(Findings & Clarifications) Tj
+ET
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+44. 475.1299999999999386 Td
+(REQ-01 · Missing Detail · Medium Severity · Ref: R1 · Requires Confirmation) Tj
+ET
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.059 0.09 0.165 rg
+44. 463.0899999999999181 Td
+(File size unspecified) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 445.5999999999999091 Td
+(Relevant Text: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+114.7299999999999898 445.5999999999999091 Td
+("upload brand guidelines") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 430.1799999999998931 Td
+(What Is Stated: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.118 0.161 0.231 rg
+119.1400000000000148 430.1799999999998931 Td
+(Users can upload brand guidelines.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 414.7599999999998772 Td
+(What Is Unclear: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.118 0.161 0.231 rg
+124.7199999999999989 414.7599999999998772 Td
+(Max file size.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 399.3399999999998613 Td
+(Description: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.118 0.161 0.231 rg
+106.8100000000000023 399.3399999999998613 Td
+(File limits are undefined.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 383.9199999999998454 Td
+(Why It Matters: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.118 0.161 0.231 rg
+118.6899999999999977 383.9199999999998454 Td
+(Prevents abuse.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 368.4999999999998295 Td
+(Suggested Clarification: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.059 0.09 0.165 rg
+157.5699999999999932 368.4999999999998295 Td
+(Clarify accepted file sizes.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 353.0799999999998136 Td
+(Proposed Default \(Requires Confirmation\): ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.706 0.325 0.035 rg
+236.8599999999999568 353.0799999999998136 Td
+(10 MB \(requires confirmation\)) Tj
+ET
+0.89 0.91 0.94 RG
+0.5 w
+44. 337.6599999999997976 m
+551.2799999999999727 337.6599999999997976 l
+S
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0.059 0.09 0.165 rg
+44. 328.6599999999997408 Td
+(2. Edge Cases & Failure Scenarios) Tj
+ET
+0.89 0.91 0.94 RG
+0.6 w
+44. 322.6599999999997408 m
+551.2799999999999727 322.6599999999997408 l
+S
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+44. 308.6599999999997408 Td
+(Total: 1 scenarios  ·  Essential: 1  ·  Important: 0  ·  Advanced / Optional: 0) Tj
+ET
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+44. 288.2399999999997817 Td
+(EC-01 · Essential · Empty or Missing Inputs · High Priority) Tj
+ET
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.059 0.09 0.165 rg
+44. 276.1999999999998181 Td
+(Empty upload) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 258.709999999999809 Td
+(Related Requirement: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+147.1299999999999955 258.709999999999809 Td
+(upload brand guidelines) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 243.2899999999998499 Td
+(Why Essential: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.118 0.161 0.231 rg
+118.1500000000000057 243.2899999999998499 Td
+(Breaks core upload flow.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 227.8699999999998909 Td
+(Scenario: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.118 0.161 0.231 rg
+95.2900000000000063 227.8699999999998909 Td
+(User submits with no file.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 212.4499999999999318 Td
+(Expected Behavior: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.059 0.09 0.165 rg
+138.0400000000000205 212.4499999999999318 Td
+(Show inline validation error.) Tj
+ET
+0.89 0.91 0.94 RG
+0.5 w
+44. 197.0299999999999727 m
+551.2799999999999727 197.0299999999999727 l
+S
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0.059 0.09 0.165 rg
+44. 188.0299999999999727 Td
+(3. User Stories & Acceptance Criteria) Tj
+ET
+0.89 0.91 0.94 RG
+0.6 w
+44. 182.0299999999999727 m
+551.2799999999999727 182.0299999999999727 l
+S
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+44. 168.0299999999999727 Td
+(Total Stories: 1) Tj
+ET
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+44. 147.6100000000000136 Td
+(US-01 · Confirmed Requirement · High Priority · Actor: content creator) Tj
+ET
+BT
+/F2 10.2 Tf
+11.7299999999999986 TL
+0.059 0.09 0.165 rg
+44. 135.57000000000005 Td
+(As a content creator, I want to upload brand guidelines, so that outputs stay consistent.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 117.4940000000000282 Td
+(Source Requirement: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+145.1499999999999773 117.4940000000000282 Td
+(upload brand guidelines) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 102.0740000000000691 Td
+(Acceptance Criteria:) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.2 0.255 0.333 rg
+58. 87.65400000000011 Td
+(1. Given user is on upload screen, When a file is uploaded, Then system confirms upload.) Tj
+ET
+0.89 0.91 0.94 RG
+0.5 w
+44. 73.234000000000151 m
+551.2799999999999727 73.234000000000151 l
+S
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.58 0.639 0.722 rg
+250.1199999999999761 24. Td
+(SpecAuditor  ·  Page 1 of 2) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 1881
+>>
+stream
+0.5 w
+0.89 0.91 0.94 RG
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0.059 0.09 0.165 rg
+44. 795.8899999999999864 Td
+(4. Test Cases) Tj
+ET
+0.89 0.91 0.94 RG
+0.6 w
+44. 789.8899999999999864 m
+551.2799999999999727 789.8899999999999864 l
+S
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+44. 775.8899999999999864 Td
+(Total: 1 test cases  ·  Confirmed Basis: 1  ·  Depends on Assumption: 0) Tj
+ET
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+44. 755.4700000000000273 Td
+(TC-001 · Positive · High Priority · Confirmed Requirement) Tj
+ET
+BT
+/F2 10.2 Tf
+11.7299999999999986 TL
+0.059 0.09 0.165 rg
+44. 743.42999999999995 Td
+(Upload valid file) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 726.3540000000000418 Td
+(Source Reference: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+133.539999999999992 726.3540000000000418 Td
+(upload brand guidelines) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 710.9339999999999691 Td
+(Preconditions: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.118 0.161 0.231 rg
+117.2500000000000142 710.9339999999999691 Td
+(User is signed in.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 695.51400000000001 Td
+(Test Steps:) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.2 0.255 0.333 rg
+58. 681.0940000000000509 Td
+(1. Select file) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.2 0.255 0.333 rg
+58. 667.1739999999999782 Td
+(2. Submit) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+52. 651.2540000000000191 Td
+(Expected Result: ) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.059 0.09 0.165 rg
+127.0600000000000023 651.2540000000000191 Td
+(File is saved.) Tj
+ET
+0.89 0.91 0.94 RG
+0.5 w
+44. 635.83400000000006 m
+551.2799999999999727 635.83400000000006 l
+S
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.58 0.639 0.722 rg
+250.1199999999999761 24. Td
+(SpecAuditor  ·  Page 2 of 2) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R ]
+/Count 2
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+/F7 13 0 R
+/F8 14 0 R
+/F9 15 0 R
+/F10 16 0 R
+/F11 17 0 R
+/F12 18 0 R
+/F13 19 0 R
+/F14 20 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+21 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/Title (BrandFlow Audit - Full Audit Report)
+/CreationDate (D:20261225135832-00'00')
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000010499 00000 n 
+0000012324 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000008429 00000 n 
+0000008566 00000 n 
+0000010562 00000 n 
+0000010687 00000 n 
+0000010817 00000 n 
+0000010950 00000 n 
+0000011088 00000 n 
+0000011212 00000 n 
+0000011341 00000 n 
+0000011473 00000 n 
+0000011609 00000 n 
+0000011737 00000 n 
+0000011864 00000 n 
+0000011993 00000 n 
+0000012126 00000 n 
+0000012228 00000 n 
+0000012574 00000 n 
+0000012705 00000 n 
+trailer
+<<
+/Size 23
+/Root 22 0 R
+/Info 21 0 R
+/ID [ <43AFE31DDD3451F80CED7AFD5E4AD2D5> <43AFE31DDD3451F80CED7AFD5E4AD2D5> ]
+>>
+startxref
+12809
+%%EOF

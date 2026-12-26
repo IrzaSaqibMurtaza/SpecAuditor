@@ -1,0 +1,6 @@
+{
+  "name": "Requirement & Edge-Case Auditor",
+  "description": "Analyze software requirements with AI to detect ambiguities, edge cases, user stories, acceptance criteria, and test cases before implementation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
