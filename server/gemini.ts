@@ -27,7 +27,7 @@ import {
   enforceUserStoryConsistency,
   parseRefList,
   reconcileRequirementAnalysis,
-} from './consistency';
+} from './consistency.js';
 
 const MODEL_NAME = 'gemini-3.5-flash-lite';
 
